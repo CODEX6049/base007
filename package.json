@@ -1,0 +1,16 @@
+{
+  "name": "base007",
+  "version": "1.0.0",
+  "description": "this is the second file you have to complete",
+  "license": "ISC",
+  "author": "Rieggy Banele Msibi",
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
